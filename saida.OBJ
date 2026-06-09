@@ -1,0 +1,25 @@
+31 inteiro
+2 :
+8 idade 0
+27 ;
+31 inteiro
+2 :
+8 soma 1
+27 ;
+9 leia
+24 (
+8 idade 0
+25 )
+27 ;
+8 soma 1
+1 <-
+8 idade 0
+19 +
+17 10
+27 ;
+5 escreva
+24 (
+8 soma 1
+25 )
+27 ;
+32 EOF
